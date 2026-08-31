@@ -1,0 +1,105 @@
+[1mdiff --git a/index.html b/index.html[m
+[1mindex 0e4c31a..f0a9272 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -1,64 +1,54 @@[m
+ <!DOCTYPE html>[m
+ <html>[m
+ <head>[m
+[31m-    <title>Home</title>[m
+[31m-    <link rel="stylesheet" type="text/css" media="screen" href="main.css"/>[m
+[32m+[m[32m<title>Home</title>[m
+[32m+[m[32m<link rel="stylesheet" type="text/css" media="screen" href="main.css"/>[m
+ </head>[m
+[31m-[m
+[32m+[m[41m [m
+ <body>[m
+[31m-[m
+[32m+[m[41m [m
+ <div>[m
+[31m-    <img src="logo.svg" alt="Deakin" width="200" height="210">[m
+[32m+[m[32m<img src="logo.svg" alt="Deakin" width="200" height="210">[m
+ </div>[m
+[31m-[m
+[32m+[m[41m [m
+ <h1>SIT223-SIT753 - Professional Practice in IT</h1>[m
+[31m-[m
+[31m-<h3>Unit details</h3>[m
+[31m-[m
+[31m-<table>[m
+[31m-    <tr>[m
+[31m-        <td>Year:</td>[m
+[31m-        <td>2023 unit information</td>[m
+[31m-    </tr>[m
+[31m-[m
+[31m-    <tr>[m
+[31m-        <td>Enrolment modes:</td>[m
+[31m-        <td>Trimester 1: Burwood (Melbourne), Geelong, Cloud (online)</td>[m
+[31m-    </tr>[m
+[31m-[m
+[31m-    <tr>[m
+[31m-        <td>Credit point(s):</td>[m
+[31m-        <td>1</td>[m
+[31m-    </tr>[m
+[31m-[m
+[31m-    <tr>[m
+[31m-        <td>Unit Chair:</td>[m
+[31m-        <td>Trimester 1: Azadeh Ghari Neiat</td>[m
+[31m-    </tr>[m
+[31m-[m
+[31m-    <tr>[m
+[31m-        <td>Scheduled Learning Activities:</td>[m
+[31m-        <td>1 x 3 hour active class per week, weekly drop in support.</td>[m
+[31m-    </tr>[m
+[32m+[m[41m [m
+[32m+[m[32m<h2>Unit details</h2>[m
+[32m+[m[41m [m
+[32m+[m[32m<table style="width:100%">[m
+[32m+[m[32m<tr>[m
+[32m+[m[32m<td>Year: </td>[m
+[32m+[m[32m<td>2023 unit information</td>[m
+[32m+[m[32m</tr>[m
+[32m+[m[32m<tr>[m
+[32m+[m[32m<td>Enrolment modes:</td>[m
+[32m+[m[32m<td>Trimester 2: Burwood (Melbourne), Cloud (online)</td>[m
+[32m+[m[32m</tr>[m
+[32m+[m[32m<tr>[m
+[32m+[m[32m<td>Credit point(s):</td>[m
+[32m+[m[32m<td>1</td>[m
+[32m+[m[32m</tr>[m
+[32m+[m[32m<tr>[m
+[32m+[m[32m<td>Unit Chair:</td>[m
+[32m+[m[32m<td>Trimester 2: Azadeh Ghari Neiat</td>[m
+[32m+[m[32m</tr>[m
+[32m+[m[32m<tr>[m
+[32m+[m[32m<td>Scheduled Learning Activities:</td>[m
+[32m+[m[32m<td>1 x 3 hour active class per week, weekly drop in support.</td>[m
+[32m+[m[32m</tr>[m
+ </table>[m
+[31m-[m
+[32m+[m[41m [m
+ <h3>Content</h3>[m
+[31m-[m
+[32m+[m[41m [m
+ <p>[m
+ To be successful IT graduates need to understand the use of industry tools and practices,[m
+ the ways these tools work and connect together, and the underlying professional, ethical,[m
+ and teamwork knowledge and skills needed to put these into practice in a professional manner.[m
+ </p>[m
+[31m-[m
+[31m-<h3>Hurdle requirement</h3>[m
+[31m-[m
+[31m-<p>[m
+[31m-To be eligible to obtain a pass in this unit, students must meet certain milestones as part of the portfolio.[m
+[31m-</p>[m
+[31m-[m
+[32m+[m[41m [m
+ <a href="https://www.deakin.edu.au/students/enrolment-and-fees/fees">[m
+[31m-    Current students[m
+[32m+[m[32m> Current students[m
+ </a>[m
+[31m-[m
+[32m+[m[41m [m
+ </body>[m
+ </html>[m
+\ No newline at end of file[m
